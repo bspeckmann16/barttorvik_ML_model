@@ -1,6 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
 .venv/
 venv/
-__pycache__/
+env/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# macOS
 .DS_Store
+
+# Environment variables
 .env
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Saved models
+models/*.joblib
+models/*.pkl
+
+# Generated current statistics
+data/current_team_stats.csv
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
